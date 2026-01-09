@@ -1,0 +1,74 @@
+{
+  "name": "Moral FastMCP Server",
+  "description": "Moral and ethical guidance server providing structured analysis and principled decision-making frameworks",
+  "version": "1.0.0",
+  "author": "FastMCP Community",
+  "license": "MIT",
+  "server": {
+    "file": "my_server.py",
+    "name": "Moral FastMCP Server",
+    "description": "Production-ready moral guidance server"
+  },
+  "capabilities": {
+    "tools": [
+      {
+        "name": "get_moral_principle",
+        "description": "Get detailed information about specific moral principles"
+      },
+      {
+        "name": "list_moral_principles", 
+        "description": "List all available moral principles with descriptions"
+      },
+      {
+        "name": "analyze_ethical_scenario",
+        "description": "Analyze ethical dilemmas with structured guidance"
+      },
+      {
+        "name": "create_moral_assessment",
+        "description": "Create comprehensive moral assessments for any situation"
+      },
+      {
+        "name": "get_daily_moral_reflection",
+        "description": "Get daily reflection prompts and moral challenges"
+      }
+    ],
+    "resources": [
+      {
+        "uri": "moral://principles",
+        "description": "Comprehensive moral principles guide"
+      },
+      {
+        "uri": "moral://scenarios", 
+        "description": "Ethical scenarios collection with analysis"
+      },
+      {
+        "uri": "moral://daily-guide",
+        "description": "Daily moral guidance and reflection questions"
+      }
+    ]
+  },
+  "keywords": [
+    "ethics",
+    "morality", 
+    "guidance",
+    "decision-making",
+    "principles",
+    "scenarios",
+    "reflection",
+    "assessment",
+    "workplace",
+    "personal-development"
+  ],
+  "categories": [
+    "education",
+    "productivity",
+    "personal-development",
+    "business"
+  ],
+  "deployment": {
+    "environment": "production",
+    "scaling": "auto",
+    "health_check": "/health",
+    "timeout": 30
+  }
+}
